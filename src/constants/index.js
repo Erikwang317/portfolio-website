@@ -21,18 +21,17 @@ export const experiences = [
   {
     title: 'Founding Engineer',
     company: 'Venream',
-    date: 'June 2024 — Present',
+    date: 'June 2024 — June 2025',
     points: [
       'Engineered e-commerce platform using MedusaJS, customizing the frontend with React, achieving 95.6% customer satisfaction rate.',
-      'Administered technical team of 12 interns to enhance platform functionality, contributing to 20% increase in operational efficiency.',
+      'Administered technical team of 12 interns to enhanced platform functionality, contributing to 20% increase in operational efficiency.',
       'Remodeled landing page through code reviews and significantly boosted code reusability, efficiency, and collaboration by 30%.',
-      'Coordinated meetings to convert business ideas into actionable features, steering company direction and advancing product value.',
     ],
   },
   {
     title: 'Full-Stack Engineer Intern',
     company: 'ThankUPet',
-    date: 'May 2024 — Present',
+    date: 'May 2024 — October 2024',
     points: [
       'Led engineering efforts that developed tailored full-stack architecture, optimizing backend and frontend integration effectively.',
       'Managed CI/CD processes with Vercel and GitHub Actions, achieving 99.9% uptime while reducing deployment errors by 50%.',
@@ -44,7 +43,7 @@ export const experiences = [
     company: 'iSolvRisk Inc',
     date: 'March 2023 — September 2023',
     points: [
-      'Engineered user-responsive Angular web application with Auth0 to notably improve UI accessibility and reduce login issues by 25%.',
+      'Built user-responsive Angular web application with Auth0 to notably improve UI accessibility and reduce login issues by 25%.',
       'Crafted and integrated new features for over 10 web pages using Angular, serving 100+ customers with diverse and varied needs.',
       'Spearheaded React-based web development project, incorporating music visualizer models to enhance user engagement by 15%.',
     ],
@@ -86,9 +85,9 @@ export const projects = [
 ]
 
 export const skills = {
-  'Languages': ['Python', 'JavaScript', 'TypeScript', 'C++', 'Java', 'HTML', 'CSS'],
+  'Languages': ['Java', 'Python', 'C/C++', 'JavaScript', 'TypeScript', 'Golang', 'HTML/CSS'],
   'ML / AI': ['TensorFlow', 'PyTorch', 'NLP', 'Computer Vision', 'Deep Learning'],
-  'Web & Tools': ['React', 'Tailwind CSS', 'Git', 'Figma', 'Angular', 'Flutter'],
+  'Web & Tools': ['React', 'Angular', 'Flutter', 'MongoDB', 'MySQL', 'Git', 'AWS', 'CI/CD'],
 }
 
 export const education = [

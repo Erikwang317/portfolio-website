@@ -35,8 +35,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="/portfolio-website/resume.pdf"
-              download="resume.pdf"
+              href={`${import.meta.env.BASE_URL}resume.pdf`}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm px-4 py-2 rounded-lg bg-accent/10 text-accent border border-accent/20 hover:bg-accent/20 transition-colors"
@@ -77,8 +76,7 @@ export default function Navbar() {
             ))}
             <li>
               <a
-                href="/portfolio-website/resume.pdf"
-                download="resume.pdf"
+                href={`${import.meta.env.BASE_URL}resume.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm px-4 py-2 rounded-lg bg-accent/10 text-accent border border-accent/20 hover:bg-accent/20 transition-colors"

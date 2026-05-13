@@ -23,8 +23,8 @@ export default function About() {
           variants={fadeIn('up', 0.15)}
           className="text-muted text-base md:text-lg leading-relaxed max-w-2xl mb-16"
         >
-          I'm a software engineer pursuing my M.S. in Computer Science at Brown University, with a focus
-          on machine learning, deep learning, and natural language processing. I hold a B.A. in Computer
+          I'm a software engineer with an M.S. in Computer Science from Brown University, where I focused
+          on machine learning, deep learning, and natural language processing. I also hold a B.A. in Computer
           Science and Economics from Colgate University. I'm passionate about building intelligent systems
           that bridge research and production — from training neural networks to deploying scalable
           full-stack applications.
