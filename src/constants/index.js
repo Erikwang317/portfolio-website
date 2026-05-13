@@ -8,6 +8,17 @@ export const navLinks = [
 
 export const experiences = [
   {
+    title: 'Software Engineer',
+    company: 'MathWorks',
+    date: 'June 2025 — Present',
+    points: [
+      'Developed internal agentic AI tools and skill modules to standardize cross-functional workflows, enabling consistent orchestration.',
+      'Modernized a critical on-prem Java cron job to AWS EKS, converting it into a containerized cloud-native scheduled workload.',
+      'Built a GitHub Actions CI/CD pipeline to atomically manage non-snapshot artifacts, reducing manual deployment effort by 70%.',
+      'Architected a Japanese tokenizer with query augmentation, enabling a cloud-compatible search solution across environments.',
+    ],
+  },
+  {
     title: 'Founding Engineer',
     company: 'Venream',
     date: 'June 2024 — Present',
@@ -46,16 +57,6 @@ export const experiences = [
       'Implemented LSTM neural networks for precise investment trend prediction, achieving 10% increase in portfolio performance targets.',
       'Utilized Latent Dirichlet Allocation for topic modeling, empowering decision-makers with representation of investment opportunities.',
       'Established data processing pipeline, handling over 30,000 articles with NLP-driven word embeddings for detailed sentiment analysis.',
-    ],
-  },
-  {
-    title: 'Software Developer Intern',
-    company: 'HopeRun Software Co',
-    date: 'May 2021 — August 2021',
-    points: [
-      'Managed and optimized Maven and Spring Boot web application, significantly boosting user experience for over 1000 customers.',
-      'Optimized MySQL database structures with schemas and stored procedures, achieving substantial 30% boost in code productivity.',
-      'Leveraged Postman for validating endpoint integrity and optimizing code to strengthen application reliability and performance.',
     ],
   },
 ]
@@ -107,6 +108,6 @@ export const education = [
 
 export const socialLinks = {
   github: 'https://github.com/Erikwang317',
-  linkedin: 'https://linkedin.com/in/haiyang-wang',
-  email: 'mailto:haiyang_wang1@brown.edu',
+  linkedin: 'https://www.linkedin.com/in/haiyang-wang317/',
+  email: 'mailto:wanghaiyang317@gmail.com',
 }

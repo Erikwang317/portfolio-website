@@ -57,8 +57,7 @@ export default function Hero() {
           transition={{ duration: 0.5, delay: 0.3 }}
           className="text-muted text-base md:text-lg max-w-xl leading-relaxed mb-12"
         >
-          I build intelligent systems and full-stack applications. M.S. Computer Science at Brown University, specializing in deep learning, NLP, and computer vision.
-        </motion.p>
+          Enthusiastic software engineer building intelligent systems and full-stack applications. M.S. in Computer Science from Brown University, specializing in deep learning, NLP, and agents."        </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
